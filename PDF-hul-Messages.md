@@ -1650,7 +1650,6 @@ The trailer has no document catalogue entry ("Root") or a trailer was not found.
 Needs review
 
 ### Remediation
-Needs review
 Example 3 simply contains free text in the first lines before the file signature %PDF-1.4. A user aparently entered this text in a text editor into the PDF File. This violates the PDF specs. Neither DROID nor JHOVE detect the PDF Version. JHOVE gives also the error message "Invalid cross-reference table". Delete this text and the PDF file is fine.
 
 ## PDF-HUL-88
