@@ -1245,13 +1245,13 @@ Needs review
 
 * Type: PdfInvalidException
 * Source location: [PdfModule.java L1020](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/PdfModule.java#L1020)
-* Examples: [1](http://wiki.opf-labs.org/download/attachments/101613571/SIP179680_ReColl-146381_eth-25337-01.pdf)
+* Examples: [1](http://wiki.opf-labs.org/download/attachments/101613571/SIP179680_ReColl-146381_eth-25337-01.pdf),[2](http://wiki.opf-labs.org/download/attachments/101613571/FreeTextEntryInFirstLines.pdf)
 
 ### Impact
 Needs review
 
 ### Remediation
-Needs review
+Example 2 simply contains free text in the first lines before the file signature %PDF-1.4. A user aparently entered this text in a text editor. This violates the PDF specs. Neither DROID nor JHOVE detect the PDF Version. Delete this text and the PDF file is fine.
 
 
 ## PDF-HUL-67
@@ -1644,14 +1644,14 @@ The trailer has no document catalogue entry ("Root") or a trailer was not found.
 
 * Type: Error Message, Malformed
 * Source location: [PdfModule.java L1339](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/PdfModule.java#L1339)
-* Examples: [1](https://drive.google.com/open?id=0Bxn2YxzZ-3xCdi10RGM4Y3lqdVU), [2](http://wiki.opf-labs.org/download/attachments/101613571/SIP179680_ReColl-146381_eth-25337-01.pdf)
+* Examples: [1](https://drive.google.com/open?id=0Bxn2YxzZ-3xCdi10RGM4Y3lqdVU), [2](http://wiki.opf-labs.org/download/attachments/101613571/SIP179680_ReColl-146381_eth-25337-01.pdf), [3](http://wiki.opf-labs.org/download/attachments/101613571/FreeTextEntryInFirstLines.pdf)
 
 ### Impact
 Needs review
 
 ### Remediation
 Needs review
-
+Example 3 simply contains free text in the first lines before the file signature %PDF-1.4. A user aparently entered this text in a text editor into the PDF File. This violates the PDF specs. Neither DROID nor JHOVE detect the PDF Version. JHOVE gives also the error message "Invalid cross-reference table". Delete this text and the PDF file is fine.
 
 ## PDF-HUL-88
 
